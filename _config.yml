@@ -1,0 +1,2 @@
+# These files stay in the repository and are not served as pages.
+exclude: [README.md]
